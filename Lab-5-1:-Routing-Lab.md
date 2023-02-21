@@ -1,0 +1,1 @@
+Objective: Our objective in this lab is to configure and observe a simple routed network.
