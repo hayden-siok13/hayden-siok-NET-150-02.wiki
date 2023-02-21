@@ -1,0 +1,4 @@
+Objective: The objective of this lab was to become more familiar with the network emulator tool, Packet Tracer. Along with gaining some more exposure to Address Resolution Protocol and Ethernet as well as develop a deeper understanding of the relationship between these two protocols. In this lab we built a simple network of four PCs connected to a switch. We then observed the MAC-address-table and the information that it contained. To set up the network we used 4 PCs and connected them to a switch through FastEthernet and gave them IPs and subnet masks.
+Commands:
+Enable: used to enter admin mode on the packet tracer switch, changes from "switch>" to "switch#"
+show mac-address-table: is a command used to show the mac-address-table, which contains information on the MAC addresses and the corresponding ports
