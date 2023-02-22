@@ -1,1 +1,1 @@
-Objective: Our objective in this lab is to configure and observe a simple routed network.
+Objective: Our objective in this lab is to configure and observe a simple routed network. We want to configure a network, observe he layer 2 header changes as a packet crosses a router, and recognize the role of the default gateway. 
