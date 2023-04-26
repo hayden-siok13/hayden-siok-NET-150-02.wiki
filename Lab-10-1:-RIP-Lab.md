@@ -1,0 +1,1 @@
+Objective: Our objective in this lab is to review basic router and switch configuration
