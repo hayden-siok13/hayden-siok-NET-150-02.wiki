@@ -1,1 +1,3 @@
-Objective: The objective of our lab this time was to 
+Objective: The objective of our lab this time was to build a network of two different LANS connected by routers. In this lab one LAN was supposed to indicate the US while the other Indicated Mumbai. We had to build this network from scratch and make a table of IP address and subnet masks. 
+
+When it came to the packet tracer the things that gave me the most difficultly was the assigning and configuration of the Default gateways and Ip addresses. When setting up the physical network on packet tracer I had no issues. 
